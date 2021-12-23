@@ -4,7 +4,7 @@
   "license": "MIT",
   "main": "index.js",
   "scripts": {
-    "dev": "yarn ts-node-dev --transpile-only ./api/serverful.ts",
+    "dev": "node init && yarn ts-node-dev --transpile-only ./api/serverful.ts",
     "vercel:dev": "vercel dev",
     "generate:nexus": "ts-node --transpile-only schema",
     "now-build": "yarn prisma generate && yarn -s generate:nexus",
